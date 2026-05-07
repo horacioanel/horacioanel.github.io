@@ -1,0 +1,18 @@
+# Editores / sistema
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Dependencias (no aplica a este repo, pero por si se añade más adelante)
+node_modules/
+
+# Builds locales
+dist/
+build/
